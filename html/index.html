@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-do List</title>
+    <link rel="icon" type="image/x-icon" href="../img/favicon.png">
+    <link rel="stylesheet" href="../css/index.css">
+    <script src="../js/index.js" defer></script>
+</head>
+<body>
+    <header><h1>To-do List</h1></header>
+    <div id="main-div">
+        <div class="divider" id="list-display">
+            <h2>List</h2>
+            <table id="list-table">
+                <thead>
+                    <tr>
+                        <td>Item Name</td>
+                        <td>Due</td>
+                        <td>✓</td>
+                        <td>↑</td>
+                        <td>↓</td>
+                    </tr>
+                </thead>
+                <tbody id="table-editable">
+                </tbody>
+            </table>
+        </div>
+        <div class="divider" id="add-item">
+            <h2>Add Item</h2>
+            <p>
+                <label for="item-name-new">Name:</label>
+                <input type="text" id="item-name-new" name="item_name_new" placeholder="item name here...">
+            </p>
+            <p>
+                <label for="item-date-new">Due:</label>
+                <input type="date" id="item-date-new" name="item_date_new">
+                <label for="item-time-new">at</label>
+                <input type="time" id="item-time-new" name="item_time_new">
+            </p>
+            <p>
+                <label>Color: </label>
+                <button id="item-red" class="color-button" style="background-color: lightcoral;"></button>
+                <button id="item-orange" class="color-button" style="background-color: orange;"></button>
+                <button id="item-yellow" class="color-button" style="background-color: yellow;"></button>
+                <button id="item-green" class="color-button" style="background-color: greenyellow;"></button>
+                <button id="item-blue" class="color-button" style="background-color: lightblue;"></button>
+                <button id="item-purple" class="color-button" style="background-color: violet;"></button>
+                <button id="item-white" class="color-button" style="background-color: white;"></button>
+            </p>
+            <button id="new-item-submit">Add Item</button>
+        </div>
+    </div>
+</body>
+</html>

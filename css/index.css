@@ -1,0 +1,53 @@
+.divider {
+    border: 1px solid white;
+    width: fit-content;
+    border-radius: 5px;
+    padding: 5px;
+    margin: 5px;
+    display: block;
+}
+
+.color-button {
+    width: 16px;
+    height: 16px;
+    border-radius: 16px;
+    border: 2px solid white;
+}
+
+body {
+    background-color: black;
+    color: white;
+}
+
+h1, h2 {
+    text-align: center;
+    border-bottom: 1px solid white;
+}
+
+#main-div {
+    display: flex;
+    justify-content: center;
+}
+
+* {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+button, input {
+    background-color: white;
+    border-color: white;
+}
+
+td {
+    text-align: center;
+}
+
+table {
+    border-collapse: collapse;
+    border-style: hidden;
+}
+
+td, th {
+    border: 1px solid white;
+    padding: 5px;
+}
